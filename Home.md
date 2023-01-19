@@ -1,7 +1,7 @@
-Welcome to the Cellphone-project wiki!
+# Welcome to the Cellphone-project wiki!
 The project is goin to be done by CLIVE MASETA , MUNASHE MAGWANI, NATALIE MAKANDA AND SPENCER TAAPEDZA. The project is divided into two parts, the database which will will be created using Access and the interface which will be created by visual basic. Both parts will be linked ,where you can enter your information into interface and it will be saved into the saved into the database. While using the application created you will be able to create , save ,edit, clear, update and delete 
 
-**The DATABASE**
+# **The DATABASE**
 It will contain ENTITIES:
 1.Cellphone
 2.Manufacturer
